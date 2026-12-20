@@ -21,8 +21,10 @@ cd prow-api
 node prow.mjs demo
 ```
 
+To check connectivity, run `node prow.mjs spec`. It reads the live [OpenAPI document](https://app.prowdex.com/api/v1/openapi.json) without credentials. For current quotes, [create a read-only key](https://app.prowdex.com/settings/api/new).
+
 - **Build a market dashboard** with [JavaScript](https://github.com/prowdex/prow-api#read-a-quote-in-javascript) or [Python](https://github.com/prowdex/prow-api/tree/main/python). Compare BTC funding rates, look up spot pairs and search prediction markets.
 - **Connect an AI agent** through [hosted MCP](https://github.com/prowdex/prow-api/tree/main/mcp) or the [agent skill](https://github.com/prowdex/prow-api/tree/main/skills/prow-bots). Start with a read-only key.
 - **Prepare a trading bot** with the [Grid, DCA, Ladder, arbitrage, funding and hedge examples](https://github.com/prowdex/prow-api/tree/main/examples). Validate the settings, then review and sign in Prow.
 
-[Explore markets](https://prowdex.com/perp-markets) &nbsp;&nbsp; [Compare fees](https://prowdex.com/fees) &nbsp;&nbsp; [Read the OpenAPI specification](https://app.prowdex.com/api/v1/openapi.json)
+[Explore markets](https://prowdex.com/perp-markets) &nbsp;&nbsp; [Compare fees](https://prowdex.com/fees) &nbsp;&nbsp; [Browse public API tools](https://prowdex.com/docs/api/tools)
